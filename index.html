@@ -32,6 +32,7 @@
                     <div class="eyebrow"><span></span> 버럭쌤TV</div>
                     <h1 id="hero-title">교육반 선택부터<br />가입까지, 한곳에서.</h1>
                     <p>수강료와 교육 내용, 가입 절차를 확인하고<br class="desktop-only" /> 나에게 맞는 교육반을 찾아보세요.</p>
+                    <p>궁금해 하시는 모든게 정리 되어있습니다 모두 읽어주세요</p>
                     <div class="actions"><a class="btn light" href="#courses">교육반 및 수강료 <span
                                 aria-hidden="true">↗</span></a><a class="btn ghost" href="#join">가입 방법 <span
                                 aria-hidden="true">→</span></a></div>
@@ -60,81 +61,12 @@
                     </div>
                     <p class="lead">VIP 교육반과 유튜브 멤버십은 가입 방법이 서로 다릅니다.</p>
                 </div>
-                <div class="group">
-                    <h3>VIP 교육반</h3><span>별도 상담 후 가입</span>
-                </div>
-                <div class="grid" id="vip-courses"></div>
-                <p class="note">VIP 수강료는 표시된 수강 기간에 대한 금액입니다. VAT 포함 금액을 함께 안내드립니다.</p>
-                <div class="group">
-                    <h3>유튜브 멤버십</h3><span>유튜브에서 직접 가입</span>
-                </div>
-                <div class="grid" id="youtube-courses"></div>
-                <div class="card education-card">
-                    <h3>자세한 교육 내용</h3>
-                    <p>교육 과정에 대한 상세 안내는 아래 네이버 카페 게시글을 참고해 주세요.</p><a class="btn education-button"
-                        data-education-link="" rel="noopener noreferrer" target="_blank">네이버 카페 교육 안내 보기 ↗</a>
-                </div>
-            </div>
-        </section>
-        <section id="recommend">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <div class="section-kicker">COURSE FINDER</div>
-                        <h2>어느 반에 가입해야 할까요?</h2>
-                    </div>
-                    <p class="lead">원하시는 이용 목적을 선택하시면 해당 교육반을 안내해 드립니다.</p>
-                </div>
-                <div class="card">
-                    <div class="finder"><label for="purpose">원하시는 교육 방향<select id="purpose">
-                                <option value="">선택해 주세요</option>
-                                <option value="beginner">주식이 처음이라 방송을 보며 공부하고 싶어요.</option>
-                                <option value="swing">종목 추천을 받고 싶어요.</option>
-                                <option value="chart">종목 추천과 시나리오, 트레이딩 다시보기를 원해요.</option>
-                                <option value="office">실시간 매수·매도 안내만 받고 싶어요.</option>
-                                <option value="pro">주식 기법과 실시간 트레이딩을 배우고 싶어요.</option>
-                                <option value="accum">전업반을 1년 이상 수강했고 더 이어서 배우고 싶어요.</option>
-                            </select></label></div>
-                    <div aria-live="polite" class="result" hidden="" id="result">
-                        <h3 id="result-title"></h3>
-                        <p id="result-text"></p><a class="btn outline" href="#join" id="result-link">가입 방법 확인</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="join">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <div class="section-kicker">02 / MEMBERSHIP</div>
-                        <h2>가입 방법 및 가입 조건</h2>
-                    </div>
-                    <p class="lead">가입하려는 교육반에 맞는 절차를 확인해 주세요.</p>
-                </div>
-                <article class="card" id="youtube-join">
-                    <div class="label">유튜브 멤버십</div>
-                    <h3>방송 다시보기 · 스윙반 · 차트반</h3>
-                    <ol class="steps">
-                        <li>
-                            <div><b>유튜브에 로그인합니다.</b><span>본인의 구글 계정으로 로그인해 주세요.</span></div>
-                        </li>
-                        <li>
-                            <div><b>버럭쌤TV 채널에 접속합니다.</b><span>유튜브에서 버럭쌤TV를 검색해 주세요.</span></div>
-                        </li>
-                        <li>
-                            <div><b>채널의 가입 버튼을 선택합니다.</b><span>일반 구독 버튼과 유료 가입 버튼은 다릅니다.</span></div>
-                        </li>
-                        <li>
-                            <div><b>원하시는 멤버십을 선택하고 결제합니다.</b><span>등급별 가격과 혜택을 확인해 주세요.</span></div>
-                        </li>
-                    </ol>
-                    <p>더 자세한 가입 방법은 네이버 카페의 멤버십 가입 안내를 참고해 주세요.</p>
-                </article>
-                <div class="group">VIP 교육반 가입 절차</div>
-                <div class="grid">
+                <div class="group">VIP 교육반 소개 & 가입 방법</div>
+                <div class="grid" id="class_list">
                     <article class="card" id="office-join">
                         <h3>직장반</h3>
                         <p class="condition" data-vip-condition="office"></p>
+                        <p>주식에 집중할 수 없는 직장인에게 특화된 반입니다.</p>
                         <ol class="steps">
                             <li>
                                 <div><b>매니저에게 가입 문의</b></div>
@@ -177,6 +109,76 @@
                         </ol><a class="btn outline" href="#contact">가입 상담 안내</a>
                     </article>
                 </div>
+                <div class="group">
+                    <h3>유튜브 멤버십</h3><span>유튜브에서 직접 가입</span>
+                </div>
+                <div class="grid" id="youtube-courses"></div>
+                <div class="group">
+                    <h3>VIP 교육반 가격 안내</h3><span>별도 상담 후 가입</span>
+                </div>
+                <div class="grid" id="vip-courses"></div>
+                <p class="note">VIP 수강료는 표시된 수강 기간에 대한 금액입니다. VAT 포함 금액을 함께 안내드립니다.</p>
+                <div class="card education-card">
+                    <h3>자세한 교육 내용</h3>
+                    <p>교육 과정에 대한 상세 안내는 아래 네이버 카페 게시글을 참고해 주세요.</p><a class="btn education-button"
+                        data-education-link="" rel="noopener noreferrer" target="_blank">네이버 카페 교육 안내 보기 ↗</a>
+                </div>
+            </div>
+        </section>
+        <section id="recommend">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="section-kicker">COURSE FINDER</div>
+                        <h2>어느 반에 가입해야 할까요?</h2>
+                    </div>
+                    <p class="lead">원하시는 이용 목적을 선택하시면 해당 교육반을 안내해 드립니다.</p>
+                </div>
+                <div class="card">
+                    <div class="finder"><label for="purpose">원하시는 교육 방향<select id="purpose">
+                                <option value="">선택해 주세요</option>
+                                <option value="beginner">주식이 처음이라 방송을 보며 공부하고 싶어요.</option>
+                                <option value="swing">한달에 1,2번 종목 추천을 받고 싶어요.</option>
+                                <option value="chart">종목 추천과 시나리오, 트레이딩 다시보기를 원해요.</option>
+                                <option value="office">실시간 매수·매도 안내만 받고 싶어요.</option>
+                                <option value="pro">주식 기법과 실시간 트레이딩을 배우고 싶어요.</option>
+                                <option value="accum">전업반을 1년 이상 수강했고 더 이어서 배우고 싶어요.</option>
+                            </select></label></div>
+                    <div aria-live="polite" class="result" hidden="" id="result">
+                        <h3 id="result-title"></h3>
+                        <p id="result-text"></p><a class="btn outline" href="#join" id="result-link">가입 방법 확인</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="join">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="section-kicker">02 / MEMBERSHIP</div>
+                        <h2>가입 방법 및 가입 조건</h2>
+                    </div>
+                    <p class="lead">가입하려는 교육반에 맞는 절차를 확인해 주세요.</p>
+                </div>
+                <article class="card" id="youtube-join">
+                    <div class="label">유튜브 멤버십</div>
+                    <h3>방송 다시보기 · 스윙반 · 차트반</h3>
+                    <ol class="steps">
+                        <li>
+                            <div><b>유튜브에 로그인합니다.</b><span>본인의 구글 계정으로 로그인해 주세요.</span></div>
+                        </li>
+                        <li>
+                            <div><b>버럭쌤TV 채널에 접속합니다.</b><span>유튜브에서 버럭쌤TV를 검색해 주세요.</span></div>
+                        </li>
+                        <li>
+                            <div><b>채널의 가입 버튼을 선택합니다.</b><span>일반 구독 버튼과 유료 가입 버튼은 다릅니다.</span></div>
+                        </li>
+                        <li>
+                            <div><b>원하시는 멤버십을 선택하고 결제합니다.</b><span>등급별 가격과 혜택을 확인해 주세요.</span></div>
+                        </li>
+                    </ol>
+                    <p>더 자세한 가입 방법은 네이버 카페의 멤버십 가입 안내를 참고해 주세요.</p>
+                </article>
             </div>
         </section>
         <section id="schedule">

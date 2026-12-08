@@ -450,6 +450,10 @@ main>section:not(.hero) {
   min-width: 0;
 }
 
+#class_list {
+  margin-top: 27px;
+}
+
 .label {
   font-size: 14px;
   font-weight: 750;
@@ -1455,4 +1459,20 @@ main>section:not(.hero) {
 #join .group+.grid .btn::after {
   content: '→';
   color: var(--wine);
+}
+
+/* VIP 교육반 가입 상담 버튼 정렬 */
+#office-join,
+#pro-join,
+#accum-join {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+}
+
+#office-join .btn,
+#pro-join .btn,
+#accum-join .btn {
+    margin-top: auto;
+    align-self: flex-start;
 }
