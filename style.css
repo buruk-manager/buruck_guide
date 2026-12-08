@@ -450,10 +450,6 @@ main>section:not(.hero) {
   min-width: 0;
 }
 
-#class_list {
-  margin-top: 27px;
-}
-
 .label {
   font-size: 14px;
   font-weight: 750;
@@ -1468,6 +1464,7 @@ main>section:not(.hero) {
     display: flex;
     flex-direction: column;
     align-self: stretch;
+    padding-top: 27px;
 }
 
 #office-join .btn,
@@ -1475,4 +1472,8 @@ main>section:not(.hero) {
 #accum-join .btn {
     margin-top: auto;
     align-self: flex-start;
+}
+
+#youtube-courses .card > p:not(.condition) {
+    white-space: pre-line;
 }

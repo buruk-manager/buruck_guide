@@ -83,23 +83,23 @@ window.SITE_DATA = {
   ],
   "youtube": [
     {
-      "name": "방송 다시보기",
+      "name": "찐팬 - 방송 다시보기",
       "label": "방송 복습",
-      "description": "지난 방송을 다시 시청하며 공부할 수 있는 멤버십입니다.",
+      "description": "일요일 공개방송을 다시 시청하며 공부할 수 있는 멤버십입니다.",
       "joinLink": "#youtube-join",
       "button": "가입 방법 보기"
     },
     {
-      "name": "스윙반",
+      "name": "완전찐팬 - 스윙반",
       "label": "종목 추천",
-      "description": "종목 추천을 제공하는 멤버십입니다.",
+      "description": "이전 등급 혜택 포함\n종목 추천을 제공하는 멤버십입니다.",
       "joinLink": "#youtube-join",
       "button": "가입 방법 보기"
     },
     {
-      "name": "차트반",
+      "name": "완전찐팬 - 차트반",
       "label": "종목 추천 · 시나리오 · 다시보기",
-      "description": "종목 추천, 버럭쌤 시나리오, 실시간 트레이딩 라이브 다시보기를 제공합니다.",
+      "description": "이전 등급 혜택 포함\n종목 추천, 버럭쌤 시나리오, 차트 공부, \n실시간 트레이딩 라이브 다시보기를 제공합니다.",
       "joinLink": "#youtube-join",
       "button": "가입 방법 보기"
     }
